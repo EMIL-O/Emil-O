@@ -1,5 +1,7 @@
 # Hi, I'm Emil 👋
 
+*Still writing code by hand just to feel something*
+
 I'm a software engineer based in Copenhagen, Denmark 🇩🇰
 
 I have a background in full-stack development with experience
